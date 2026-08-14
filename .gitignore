@@ -1,0 +1,10 @@
+# Java compiled output
+/bin/
+*.class
+
+# Eclipse settings
+.settings/
+
+# OS generated files
+.DS_Store
+Thumbs.db
